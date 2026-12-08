@@ -165,3 +165,31 @@ htmlcov/
 # ==========================================
 
 .cache/
+
+
+# ==========================================
+# ADDITIONAL FOUNDATION MODEL ENVIRONMENTS
+# ==========================================
+
+.venv-*/
+venv-*/
+.timesfm-source-research/
+
+# ==========================================
+# FOUNDATION MODEL CHECKPOINTS
+# ==========================================
+
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# ==========================================
+# MODEL DOWNLOAD AND CACHE DIRECTORIES
+# ==========================================
+
+huggingface/
+model_cache/
+model_cache*/
+checkpoints/
