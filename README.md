@@ -2,7 +2,7 @@
 
 ## 📌 Project Title
 
-**AI-Enhanced Hyperlocal Food Demand Forecasting and Surge Intelligence Using Machine Learning, Deep Learning, and Time-Series Foundation Models**
+**AI-Enhanced Hyperlocal Food Demand Forecasting and Surge Intelligence Using Time-Series Foundation Models**
 
 ---
 
